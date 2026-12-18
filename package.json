@@ -1,0 +1,16 @@
+{
+  "name": "midjourney-cn",
+  "version": "7.0.0",
+  "private": true,
+  "description": "Midjourney 官网中文界面与中文悬停讲解",
+  "engines": {
+    "node": "^20.19.0 || ^22.13.0 || >=24.0.0"
+  },
+  "scripts": {
+    "test": "node --test --test-concurrency=1 tests/*.cjs",
+    "pack:chrome": "python3 scripts/package.py"
+  },
+  "devDependencies": {
+    "jsdom": "29.1.1"
+  }
+}

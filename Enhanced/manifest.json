@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "Midjourney 中文增强版 · 悬停讲解",
+  "version": "7.0.0",
+  "description": "为 Midjourney 官网提供本地界面翻译与中文参数讲解。保留提示词、作品和自定义名称。",
+  "permissions": [
+    "storage"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.midjourney.com/*",
+        "https://midjourney.com/*"
+      ],
+      "js": [
+        "dictionary.js",
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "Midjourney 中文增强版",
+    "default_popup": "popup.html"
+  },
+  "icons": {
+    "16": "icon16.png",
+    "32": "icon32.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}
